@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.24 (202611292145)</title>
+      <pubDate>Sun, 29 Nov 2026 21:48:01 +0000</pubDate>
+      <sparkle:version>202611292145</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A login you give an agent now works on every page of its site: one kept for app.runwayml.com also signs in on auth.runwayml.com. Sites that host other people's pages (like github.io) stay separate.
+- When you change a login's websites, the agents that use it get the new ones (Touch ID once). No need to take access back and give it again.
+- **Give Access** always shows **Each use** and **For how long**, and an agent's row says what it already has, like «Allowed · 4 items here».
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="uZpGdcPXEDNlkvJzjKho4SgE+l1/fopKPQkH83f57mAP+ncD3FBu2uVitXUHiymNy6lGRdEbt0XH6oMuENxiAw==" length="23361577" />
+    </item>
+    <item>
       <title>0.2.3.23 (202611291850)</title>
       <pubDate>Sun, 29 Nov 2026 18:53:36 +0000</pubDate>
       <sparkle:version>202611291850</sparkle:version>
