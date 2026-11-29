@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.21 (202611290758)</title>
+      <pubDate>Sun, 29 Nov 2026 08:02:37 +0000</pubDate>
+      <sparkle:version>202611290758</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A login can keep several websites: add more with **Add Website**. AutoFill, and the agents you give it to, work on every one of them.
+- Importing from 1Password keeps every website of an item.
+- Access › Agents lists only your agents.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="LgWBq+5P6fSJpyC1ROrQJzWcE2+6GFbFlue7B64yseIqKHNAsTbu4z1nFqgaxxDM+Rcgak8COBFI+VF9ZtCRDw==" length="22032133" />
+    </item>
+    <item>
       <title>0.2.3.20 (202611280316)</title>
       <pubDate>Sat, 28 Nov 2026 03:20:04 +0000</pubDate>
       <sparkle:version>202611280316</sparkle:version>
