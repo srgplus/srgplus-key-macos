@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.23 (202611291850)</title>
+      <pubDate>Sun, 29 Nov 2026 18:53:36 +0000</pubDate>
+      <sparkle:version>202611291850</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.23</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A Key workspace now ties itself to the SRG+ Connect workspace with the same name, so its agents show up without asking you.
+- **New Workspace** lists your SRG+ Connect workspaces: pick one and its agents appear right away.
+- When no Connect workspace has the same name, **Choose Its Connect Workspace** asks once, as before.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="9jrM6QQt7Y5/QdyiUswadpZgfV0h+8cK0ZI0bdIUf7OsPqYlUr71z7JUaQcM9Ran8w+6jnnwZF6PQWO1HzT0Bg==" length="22814280" />
+    </item>
+    <item>
       <title>0.2.3.22 (202611291002)</title>
       <pubDate>Sun, 29 Nov 2026 10:05:53 +0000</pubDate>
       <sparkle:version>202611291002</sparkle:version>
