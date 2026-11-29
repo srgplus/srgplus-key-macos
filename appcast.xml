@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.22 (202611291002)</title>
+      <pubDate>Sun, 29 Nov 2026 10:05:53 +0000</pubDate>
+      <sparkle:version>202611291002</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A login keeps the site's **recovery codes**: it shows how many are left and **Copy Next Code**. **Show** lists them: click a code to mark it used, click again to take the mark off. Copying never marks a code.
+- Add codes in **Edit › Add Recovery Codes**: paste them or choose the file the site gave you (like github-recovery-codes.txt).
+- Any item keeps **files**: add them in **Edit** or drop a file on the item. Open them with Quick Look, or share them.
+- Access › Agents lists each workspace's agents from SRG+ Connect: its own, then those shared with it.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="zI8jrT3jwrsoH5QckQsQbF6qTCkHGYgiwOe46q+PmvdM7W8bZ7RiR7Abbl4js+x3WOUi0meYg4XX73IFf2rLCA==" length="22757928" />
+    </item>
+    <item>
       <title>0.2.3.21 (202611290758)</title>
       <pubDate>Sun, 29 Nov 2026 08:02:37 +0000</pubDate>
       <sparkle:version>202611290758</sparkle:version>
