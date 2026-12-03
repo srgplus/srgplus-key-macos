@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.27 (202612030738)</title>
+      <pubDate>Thu, 03 Dec 2026 07:41:27 +0000</pubDate>
+      <sparkle:version>202612030738</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.27</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- One SRG+ sign-in: if another SRG+ app is signed in on this Mac, choose **Continue as …** and confirm with Touch ID.
+- The sign-in screen is cleaner, and the email or phone code is easier to enter.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="lRrVdljmOoDlhdu/AsxGrl8NGhrVDVPF0FyXRucZT5MfmZZfRrIhCBKQ/FScg8oyiaOov8uLsELnPFOUW4dkBQ==" length="25086217" />
+    </item>
+    <item>
       <title>0.2.3.26 (202612010915)</title>
       <pubDate>Tue, 01 Dec 2026 09:22:34 +0000</pubDate>
       <sparkle:version>202612010915</sparkle:version>
