@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.28 (202612050350)</title>
+      <pubDate>Sat, 05 Dec 2026 03:53:35 +0000</pubDate>
+      <sparkle:version>202612050350</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Give your own Claude, ChatGPT or Antigravity (Gemini) an API key. Once you connect it to SRG+ Connect with your SRG+ account, it shows under Access › Your AI Apps. It reads an API with the key and never sees it. SRG+ Key asks you first each time unless you choose Allowed.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="jqfig4qoO+KfIr703ptWYmruhMEAt4EOFpBoKhkrhqx9sUt8OX5brI61zJ4kT+3zT8bopwxJZnMHzQfcCM8zDA==" length="25152266" />
+    </item>
+    <item>
       <title>0.2.3.27 (202612030738)</title>
       <pubDate>Thu, 03 Dec 2026 07:41:27 +0000</pubDate>
       <sparkle:version>202612030738</sparkle:version>
