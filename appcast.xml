@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.29 (202612052303)</title>
+      <pubDate>Sat, 05 Dec 2026 23:07:05 +0000</pubDate>
+      <sparkle:version>202612052303</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.29</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+**Hand a workspace over.** The owner of a client workspace can offer it to one of its members (workspace settings › Hand Over). When they accept, every vault gets a new key on their device, they manage the workspace, and you keep the access they choose. The button shows once SRG+'s servers are updated.
+
+- Fixes: a vault kept on this device from before a hand-over opens and catches up.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="2BuF6JiZTP+ivpILXSLD/KHp/t2FZ/b1lX1dwLlmJVIlBOd6C6ZEcJzcMoUCKxWGHxTN+EuLP0hAYFZ+KfdBDw==" length="26466683" />
+    </item>
+    <item>
       <title>0.2.3.28 (202612050350)</title>
       <pubDate>Sat, 05 Dec 2026 03:53:35 +0000</pubDate>
       <sparkle:version>202612050350</sparkle:version>
