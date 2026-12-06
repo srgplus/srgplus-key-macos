@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.31 (202612060536)</title>
+      <pubDate>Sun, 06 Dec 2026 05:40:08 +0000</pubDate>
+      <sparkle:version>202612060536</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+**Agents and your AI apps can ask you to save a key.** When an agent or Claude makes a new login or API key, it asks you in Requests to save it, and never sees the value. You paste the value in SRG+ Key, pick the vault and confirm with Touch ID. If you choose, the agent gets access to the new item at the same time.
+
+- SRG+ Key tells you when a new ask comes in. Clicking the notification opens Requests.
+- An ask shows who asked, what the item is for and why. You can decline it, or give an item you already keep instead.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="8CG6+6DTEdDmHjbmAAlclu/Sl6Rl7n9Wi0JVmmIQo/m9pEcmq98m5U4Pjw6S8KV95Oh2TSH6MX1mLLP+ipZ4DQ==" length="27367551" />
+    </item>
+    <item>
       <title>0.2.3.30 (202612060008)</title>
       <pubDate>Sun, 06 Dec 2026 00:12:41 +0000</pubDate>
       <sparkle:version>202612060008</sparkle:version>
