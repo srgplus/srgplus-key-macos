@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.32 (202612080348)</title>
+      <pubDate>Tue, 08 Dec 2026 03:53:15 +0000</pubDate>
+      <sparkle:version>202612080348</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.32</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+**Your AI apps show their own logos.** In Give Access and in Agents, Claude, ChatGPT, Grok and Antigravity now show their real app icons instead of two letters.
+
+- The Give Access sheets fit the iPhone screen.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="iwg2/48mJRZwo9OeGKMWnJ1wnkp2a3rpewQVX+IRrMEOON39w1v7nMeVeZnyBdu6UKmjZuf0KrQ9BnrM59aLBw==" length="27375277" />
+    </item>
+    <item>
       <title>0.2.3.31 (202612060536)</title>
       <pubDate>Sun, 06 Dec 2026 05:40:08 +0000</pubDate>
       <sparkle:version>202612060536</sparkle:version>
