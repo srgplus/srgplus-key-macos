@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.35 (202612110902)</title>
+      <pubDate>Fri, 11 Dec 2026 09:07:15 +0000</pubDate>
+      <sparkle:version>202612110902</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Enter Login from an agent's sign-in card now finds the login you already keep for that site in any of your vaults (My Vault or another workspace) and offers it. One Touch ID copies it into the agent's workspace and gives it to the agent.
+- The link from SRG+ opens the agent's workspace, and shows what it is doing instead of an empty screen.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="j+M283lh4oF/lRT22BpMYMqMsnClMB9xy7VF7nmVXcRagBK2siXkVlWR2lwfrKdL1WC6wt2RxsHvijZyvC73Aw==" length="29016616" />
+    </item>
+    <item>
       <title>0.2.3.34 (202612110443)</title>
       <pubDate>Fri, 11 Dec 2026 04:48:51 +0000</pubDate>
       <sparkle:version>202612110443</sparkle:version>
