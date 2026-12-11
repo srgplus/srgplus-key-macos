@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.36 (202612111012)</title>
+      <pubDate>Fri, 11 Dec 2026 10:17:28 +0000</pubDate>
+      <sparkle:version>202612111012</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.36</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A sign-in request opened from SRG+ is now read at once instead of waiting for the workspaces to sync, so Enter Login opens its sheet without a long wait.
+- If it still cannot be read, the message says what Key saw.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="pjV4zNlhMX0xEHYeY/ccxFUxea9VeXBh1b3R8COJxDh+B6Ke3TyKMJozZAjxRiRAOB4TNmqJoJSCY6bsIDGfCQ==" length="29032096" />
+    </item>
+    <item>
       <title>0.2.3.35 (202612110902)</title>
       <pubDate>Fri, 11 Dec 2026 09:07:15 +0000</pubDate>
       <sparkle:version>202612110902</sparkle:version>
