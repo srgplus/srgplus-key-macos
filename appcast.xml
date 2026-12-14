@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.37 (202612142241)</title>
+      <pubDate>Mon, 14 Dec 2026 22:45:18 +0000</pubDate>
+      <sparkle:version>202612142241</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Share an item as a link, like 1Password: choose when the link expires, whether anyone with the link or only some people by email can open it (they get a code by email), and whether it can be viewed only once.
+- The person opening it needs no SRG+ Key: the link opens in any browser, and the link's key never reaches our server.
+- Each item shows its shared links, who opened them, and Stop Sharing. Settings › Vault lists all your open links with Stop All.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="UdsAqijgDZfBsO6MCP+uvXu/st+WpSsfTlmFAZg6JJ4REj3RLMMu5VR3TTSn8+kiP3mJ9cT9krf052LPpP1AAQ==" length="31249064" />
+    </item>
+    <item>
       <title>0.2.3.36 (202612111012)</title>
       <pubDate>Fri, 11 Dec 2026 10:17:28 +0000</pubDate>
       <sparkle:version>202612111012</sparkle:version>
