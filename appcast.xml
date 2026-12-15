@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.38 (202612150359)</title>
+      <pubDate>Tue, 15 Dec 2026 04:10:12 +0000</pubDate>
+      <sparkle:version>202612150359</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Search finds items in every workspace you can open and shows them in groups, each under its workspace's name: the open workspace first, then your own workspaces and My Vault, then the workspaces others share with you.
+- Every workspace with matches gets a place in the list, so the open one no longer pushes the others out. The vault's name shows on the right only when it is not the workspace's main vault.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="dmW+EqySITchIBQnwIM/9VlBTmF2NlRkYDtvnpCTsYYlsDInSNuiw1Q5tuJ7nsyBvgpDKx5bd5fauentX9+cCQ==" length="31320563" />
+    </item>
+    <item>
       <title>0.2.3.37 (202612142241)</title>
       <pubDate>Mon, 14 Dec 2026 22:45:18 +0000</pubDate>
       <sparkle:version>202612142241</sparkle:version>
