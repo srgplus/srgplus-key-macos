@@ -6,6 +6,22 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.40 (202612191034)</title>
+      <pubDate>Sat, 19 Dec 2026 10:38:25 +0000</pubDate>
+      <sparkle:version>202612191034</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Every item type you know from 1Password: Identity, Document, Server, Wi-Fi Router, Passport and more, each with its own fields.
+- Add your own fields and sections to any item, and tag items.
+- Edit Vault: change a vault's name, icon and picture. Edit Workspace: give a workspace its picture.
+- The 1Password import keeps passkeys, recovery codes and files.
+- Give Access on any item: share one item with a person, to view or to edit.
+- Card and bank marks, and Turn On AutoFill right from the app.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="iDYUzqk28y2PHDy6CBE+ukrlSbunqvUYsWHfWd1AUXb4L1erzgrkaxz5n4baCU1AReIBox2XMZlYH4lDjIMkBA==" length="33472899" />
+    </item>
+    <item>
       <title>0.2.3.39 (202612150844)</title>
       <pubDate>Tue, 15 Dec 2026 08:48:54 +0000</pubDate>
       <sparkle:version>202612150844</sparkle:version>
