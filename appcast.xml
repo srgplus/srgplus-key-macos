@@ -6,6 +6,21 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.41 (202612221717)</title>
+      <pubDate>Tue, 22 Dec 2026 17:25:56 +0000</pubDate>
+      <sparkle:version>202612221717</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Every key and password on an item now works the same way: hidden, with a button to show it. That includes the main Key.
+- Add more keys to one item and give each its own name: Add Field › API Key.
+- Added keys show on the item, and you can copy them from the item's menu.
+- Fixed: removing a field while editing an item could close the app.
+- Give your own AI app, such as Claude, a login from the item's Give Access. It asks you every time it signs in.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="SZtgWLeFI98dJryz9mJEcujWQDwG4O0pSyohFDsozPC9IKNdSS7whDIjYwsVdmatow7M2uThCmhAGgW2kij5DQ==" length="33127829" />
+    </item>
+    <item>
       <title>0.2.3.40 (202612191034)</title>
       <pubDate>Sat, 19 Dec 2026 10:38:25 +0000</pubDate>
       <sparkle:version>202612191034</sparkle:version>
