@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.42 (202612230642)</title>
+      <pubDate>Wed, 23 Dec 2026 06:47:42 +0000</pubDate>
+      <sparkle:version>202612230642</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.42</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Requests from agents and AI apps now show from all your workspaces at once, grouped by workspace. If one cannot be read, the app says which one and offers Try Again.
+- When you answer a request and the switch «Give Claude access» is off, the button now says so: Use Without Giving Access, or Save Without Access.
+- If you cancel Touch ID, the window stays open and says that access was not given. Before, it closed as if it had worked.
+- Fixed: on a busy Mac with macOS 26 the app could close right after it opened.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="8h9VmoOsCXt7HRgKkz6Wx2T4vs3rE3Z0RgJl10uglPjGYGEELBesS+UPGcdplI8sUOUXWwKttHxuif1fBYGrAA==" length="33798279" />
+    </item>
+    <item>
       <title>0.2.3.41 (202612221717)</title>
       <pubDate>Tue, 22 Dec 2026 17:25:56 +0000</pubDate>
       <sparkle:version>202612221717</sparkle:version>
