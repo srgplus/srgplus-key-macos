@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.44 (202612240224)</title>
+      <pubDate>Thu, 24 Dec 2026 02:28:54 +0000</pubDate>
+      <sparkle:version>202612240224</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.44</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Allow once and Deny now wait for the server. The request stays open while your answer is on its way, says «Allowed once» or «Denied», and only then closes.
+- If the answer did not go out, the window says why and keeps the buttons: Touch ID was not confirmed, there is no internet connection, the request has ended or was answered already.
+- Pressing Allow once again after a lost connection never gives the agent a second use.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="Nzrb7WQsBmvYz/RszvednjFF44mVwJjjs3nGVdXSJ5l4LDny6ROwdjmCPmr+Mg5JqNRxQObBaAgDqS3DrrMJBA==" length="34258230" />
+    </item>
+    <item>
       <title>0.2.3.43 (202612240024)</title>
       <pubDate>Thu, 24 Dec 2026 00:29:28 +0000</pubDate>
       <sparkle:version>202612240024</sparkle:version>
