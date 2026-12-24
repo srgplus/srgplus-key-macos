@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.45 (202612242312)</title>
+      <pubDate>Thu, 24 Dec 2026 23:20:13 +0000</pubDate>
+      <sparkle:version>202612242312</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.45</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- New: Back and Forward, two arrows next to the title (⌘[ and ⌘]). Open one password, then another, and Back takes you to the first one.
+- They also go back through places in the sidebar and through items opened from another workspace, and the list scrolls to the row you came back to.
+- What you opened is remembered only while the app is unlocked.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="RGyE/zICpaAVelPgQ134qBF5lwCOP3GABmq0sOSTb9nM/HfQ09Y3BliH1rzDPR41OLWYvrCFL+wD2zixzK4PAw==" length="33983139" />
+    </item>
+    <item>
       <title>0.2.3.44 (202612240224)</title>
       <pubDate>Thu, 24 Dec 2026 02:28:54 +0000</pubDate>
       <sparkle:version>202612240224</sparkle:version>
