@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.46 (202612252031)</title>
+      <pubDate>Fri, 25 Dec 2026 20:37:48 +0000</pubDate>
+      <sparkle:version>202612252031</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.46</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- New: Duplicates. When a vault keeps the same login twice, the sidebar shows Duplicates. Merge makes the two one item with everything both had: password, passkey, code, websites and notes.
+- If the passwords differ, you pick the main one and the other stays in the item. Keep Both leaves the two as they are. Merge All merges only the logins that agree.
+- Copy to, Move to and Import now say when the login is already in that vault.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="M2NWEJQqd1LBKtiyJqn/e+tMO44EVFLuHTBXmfcJWqmNWFxOzoilyiodVNPZaGF4KZm0+mlabkrrymKfe3JSAA==" length="35486797" />
+    </item>
+    <item>
       <title>0.2.3.45 (202612242312)</title>
       <pubDate>Thu, 24 Dec 2026 23:20:13 +0000</pubDate>
       <sparkle:version>202612242312</sparkle:version>
