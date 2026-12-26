@@ -6,6 +6,24 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.47 (202612252320)</title>
+      <pubDate>Fri, 25 Dec 2026 23:25:13 +0000</pubDate>
+      <sparkle:version>202612252320</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.47</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- New: Password History. When a password changes, the old one stays in the item with its date and time. Open it from the ••• button next to the password.
+- New: Show in Large Type. A password, key or number in big characters, each with its place: digits blue, symbols red.
+- New: People in the sidebar. See everyone who has access, open a person and set what they can use in each workspace: No Access, Can View or Can Edit, for one vault or for all of them at once.
+- Take Away All Access closes every vault of every workspace for a person in one step. The vaults get new keys.
+- Add Member can give all vaults of a workspace at once.
+- Merging two logins with different passwords keeps the one you pick and puts the other into the history.
+- A login now says that it holds a passkey, and for which site.
+- Fixed: your photo and the workspaces' pictures could stay letters when you have many vaults.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="1KBnAdhZm++KB9P2dNZzO60ZHcBgtCyQRoHixZHXwGbU68ldwgeDblEuKpnSn8inmTjOLRkrNFfit1ri9UEODA==" length="36227542" />
+    </item>
+    <item>
       <title>0.2.3.46 (202612252031)</title>
       <pubDate>Fri, 25 Dec 2026 20:37:48 +0000</pubDate>
       <sparkle:version>202612252031</sparkle:version>
