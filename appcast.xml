@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.51 (202612281746)</title>
+      <pubDate>Mon, 28 Dec 2026 17:52:15 +0000</pubDate>
+      <sparkle:version>202612281746</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.51</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- A new workspace or a new vault shows at once and stays. Before, one made while SRG+ Key was syncing could disappear for about half a minute.
+- Importing several vaults from 1Password fills all of them the first time.
+- A new workspace always gets one main vault, never two with the same name.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="a5rV/YNEY+jr3ppchmI9DtlYhPCu82ma5DCySvo/H95ve2P32SinnQLwh0kfX9XSTwqKefj1B8sOy0i+/IAmBQ==" length="37140675" />
+    </item>
+    <item>
       <title>0.2.3.50 (202612270030)</title>
       <pubDate>Sun, 27 Dec 2026 00:35:06 +0000</pubDate>
       <sparkle:version>202612270030</sparkle:version>
