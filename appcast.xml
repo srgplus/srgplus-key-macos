@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.55 (202612300720)</title>
+      <pubDate>Wed, 30 Dec 2026 07:29:36 +0000</pubDate>
+      <sparkle:version>202612300720</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.55</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Forgot your master password and cannot open SRG+ Key anywhere? «Forgot Master Password?» now has Start Over: a new, empty SRG+ Key with the same SRG+ account.
+- You see first what is lost and what you can come back to. We email you, and 72 hours pass before anything is erased. Any device that still opens SRG+ Key can stop it, and so does unlocking.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="/HvyNS+qpwEJas6JSk9tO6KmfBSCLzVJOZeD0z33NOxm8aEkAYQSI7g+JaU+i3HJLdKn5VkqA228qBN9mIpVCw==" length="38642322" />
+    </item>
+    <item>
       <title>0.2.3.54 (202612300349)</title>
       <pubDate>Wed, 30 Dec 2026 03:57:30 +0000</pubDate>
       <sparkle:version>202612300349</sparkle:version>
