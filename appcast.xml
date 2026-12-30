@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.54 (202612300349)</title>
+      <pubDate>Wed, 30 Dec 2026 03:57:30 +0000</pubDate>
+      <sparkle:version>202612300349</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.54</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Change your master password in Settings › Security. If you forgot it, confirm with Touch ID instead of the old one. Nothing is lost, and your Secret Key stays the same.
+- Your other devices ask for the new password once. If it was not you, choose «I Didn't Change It» there within 72 hours. We also email you about every change.
+- Turning on Touch ID now asks for your master password.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="PWH5EmgJF72dXcAy0eZ32hZwwLEoxfJwbKgHCb+D0YLW8mTwJtD5W+kMV7j6hEnr9cLxVibLVT1fD6kcFJE1BA==" length="38265624" />
+    </item>
+    <item>
       <title>0.2.3.53 (202612292243)</title>
       <pubDate>Tue, 29 Dec 2026 22:49:28 +0000</pubDate>
       <sparkle:version>202612292243</sparkle:version>
