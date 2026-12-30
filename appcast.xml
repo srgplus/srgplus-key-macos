@@ -6,6 +6,20 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.56 (202612301813)</title>
+      <pubDate>Wed, 30 Dec 2026 18:19:29 +0000</pubDate>
+      <sparkle:version>202612301813</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.56</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Forgot your master password, and somebody else owns a workspace you are in? «Forgot Master Password?» › Ask the Owner: you set a new master password, compare a few words with the owner, and after 4 days they let you back in. What only you could open is gone for good, and you see it before you ask.
+- The owner gets the request in SRG+ Key and compares the words before anything opens.
+- Settings › Security › Your Devices: every device that opens your SRG+ Key, and a way to remove one. We email you when one is removed.
+- Fixed: a Mac or iPhone that was off for long could stop getting changes in a shared vault after somebody left the workspace.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="q23Pi2su37sgP4wQtNkGuCVMW599CIN5IPnNvTTqC7xzsi/bMziR0TnIWHTY12VwSUqXnPYOcRtD+CZL/ybRCA==" length="41336569" />
+    </item>
+    <item>
       <title>0.2.3.55 (202612300720)</title>
       <pubDate>Wed, 30 Dec 2026 07:29:36 +0000</pubDate>
       <sparkle:version>202612300720</sparkle:version>
