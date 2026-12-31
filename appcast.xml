@@ -6,6 +6,17 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.58 (202612310119)</title>
+      <pubDate>Thu, 31 Dec 2026 01:25:30 +0000</pubDate>
+      <sparkle:version>202612310119</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.58</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- SRG+ Key asks its server much less often, so lists of agents' requests and shared items load faster when you have many vaults.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="esAgXTyO80akshYj0b3VvCg4RJ93WFdqV5J/Xg7sFlkUn8JDtVeFbAjhFOSyoIAk3JlTFOEcHkBwHTcUkUQgBA==" length="43155617" />
+    </item>
+    <item>
       <title>0.2.3.57 (202612302052)</title>
       <pubDate>Wed, 30 Dec 2026 20:59:14 +0000</pubDate>
       <sparkle:version>202612302052</sparkle:version>
