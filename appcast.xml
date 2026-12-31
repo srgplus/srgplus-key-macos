@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.57 (202612302052)</title>
+      <pubDate>Wed, 30 Dec 2026 20:59:14 +0000</pubDate>
+      <sparkle:version>202612302052</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.57</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- Lost or stolen device? Settings › Security › Your Devices › the device › Lost or Stolen… It removes the device and gives your account and every vault you manage new keys, so the device opens nothing new. You set a new master password on the way; your other devices ask for it once.
+- Your agents keep their access. Vaults in other people's workspaces get their new key from the owner's app.
+- What the device already held could have been read: change those passwords too, bank and email first.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="3RChAdEx7germbHD3QP4fxlXMA3E8KJNcIZHJ+NSqLLySM9mJ6Y1QE8SGfEZmBGbEtwCftYnlq/Tm5NYl1O4BA==" length="43073501" />
+    </item>
+    <item>
       <title>0.2.3.56 (202612301813)</title>
       <pubDate>Wed, 30 Dec 2026 18:19:29 +0000</pubDate>
       <sparkle:version>202612301813</sparkle:version>
