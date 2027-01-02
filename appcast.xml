@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.61 (202701020229)</title>
+      <pubDate>Sat, 02 Jan 2027 02:37:47 +0000</pubDate>
+      <sparkle:version>202701020229</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.61</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- After «Lost or Stolen» changes your keys, the last page shows once this Mac uses the new ones. Copying your old workspace right away was refused at times.
+- Key stays locked if you lock it while your new keys are coming into use.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="4zwl9d5CyipjMS9//bPi+EkKI2M17jwh5SLnj1jb0kaxlxSGLPm6my5kt6OjrP00r2okKQcNjPSun2+bBnyjCQ==" length="45228821" />
+    </item>
+    <item>
       <title>0.2.3.60 (202701020113)</title>
       <pubDate>Sat, 02 Jan 2027 01:25:58 +0000</pubDate>
       <sparkle:version>202701020113</sparkle:version>
