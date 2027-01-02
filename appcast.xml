@@ -6,6 +6,19 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.60 (202701020113)</title>
+      <pubDate>Sat, 02 Jan 2027 01:25:58 +0000</pubDate>
+      <sparkle:version>202701020113</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.60</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- AutoFill, the suggestions over the keyboard and Chrome now offer the logins of every workspace, not only My Vault. Each one says which workspace or client it belongs to, and your own come first.
+- Search on iPhone and iPad finds items in every workspace, as on the Mac.
+- Locking Key while it is still opening your workspaces now stops at once.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="td5gRWh7QmEFWrUQkfnREP49kBKxLff4ii6i8zKvyFcbsdI7w5S+9H8bUi8+3YddADkGggBS6fEldZOMZ/AnBg==" length="45228187" />
+    </item>
+    <item>
       <title>0.2.3.59 (202701010407)</title>
       <pubDate>Fri, 01 Jan 2027 04:12:45 +0000</pubDate>
       <sparkle:version>202701010407</sparkle:version>
