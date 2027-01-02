@@ -6,6 +6,18 @@
     <description>Updates of SRG+ Key for Mac, downloaded outside the App Store.</description>
     <language>en</language>
     <item>
+      <title>0.2.3.62 (202701020540)</title>
+      <pubDate>Sat, 02 Jan 2027 05:48:17 +0000</pubDate>
+      <sparkle:version>202701020540</sparkle:version>
+      <sparkle:shortVersionString>0.2.3.62</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description sparkle:format="markdown"><![CDATA[
+- New: Missing Details finds logins with no website, a wrong one, or «sign in with» written only in the name, and suggests what to add. You tick and save, with Undo.
+- New: Touch ID or Face ID before a password, a code or a card number is shown or copied, then 5 minutes without asking. Settings, Security.
+]]></description>
+      <enclosure url="https://github.com/srgplus/srgplus-key-macos/releases/latest/download/SRG-Plus-Key.dmg" type="application/octet-stream" sparkle:edSignature="2VkFBoAOFCLNZwf9CAtrn82NR8BMSSypHvCtPu2k3VnA0bY/bmSoK35CERyX+9ugCF40B4bYFWUyKD7IpNJJBQ==" length="46985054" />
+    </item>
+    <item>
       <title>0.2.3.61 (202701020229)</title>
       <pubDate>Sat, 02 Jan 2027 02:37:47 +0000</pubDate>
       <sparkle:version>202701020229</sparkle:version>
